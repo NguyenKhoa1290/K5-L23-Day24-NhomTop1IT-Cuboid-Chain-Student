@@ -7,3 +7,74 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L3,s02f27,28728,Cyclist,C,D,2,E6,chinh,co,PL,hộp trùng biển quảng cáo nhà chờ xe buýt; không có xe
 1,L3,s05f18,,Car,C,D,2,E5,nang,co,T,xe con trắng sau hàng rào cây ~16 m (206 điểm; thấy trên camera) bị xóa ở lượt T; đã thêm lại occluded=1
 1,L2,s05f12,29068,Truck,B,C,2,E1,nang,co,T,hướng yaw hộp 180.0° lệch 90.9° so với đầu xe thực tế (89.1°) ở view Top và camera; đã xoay lại về 89.1° và chỉnh kích thước 5.21x2.15x2.33 m
+1,L5,s01f46,28923,Car,E,A,2,E8,nhe,co,PL,Doi thuoc tinh occluded tu 0 sang 1
+1,L5,s01f46,28928,Car,E,A,2,E8,nhe,co,PL,Doi thuoc tinh occluded tu 0 sang 1
+1,L5,s01f46,28930,Pedestrian,E,A,2,E6,chinh,co,PL,"Xoa hop ma Pedestrian tai khoang cach 15,8 m"
+1,L5,s01f46,28933,Car,E,A,2,E8,nhe,co,PL,Doi thuoc tinh occluded tu 0 sang 1
+1,L5,s01f46,28937,Car,E,A,2,E1,chinh,co,PL,"Lech huong yaw 85,1 do"
+1,L5,s01f46,28937,Car,E,A,2,E3,chinh,co,PL,"Chinh kich thuoc lech 26,9%"
+1,L5,s01f46,28937,Car,E,A,2,E7,chinh,co,PL,"Doi tam lech 1,36 m"
+1,L5,s01f46,28938,Car,E,A,2,E8,nhe,co,PL,Doi thuoc tinh occluded tu 0 sang 1
+1,L5,s01f46,28940,Car,E,A,2,E8,nhe,co,PL,Doi thuoc tinh occluded tu 0 sang 1
+1,L5,s01f46,28941,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 37,3 m"
+1,L5,s01f46,28946,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 26,2 m"
+1,L5,s01f46,,Cyclist,E,A,2,E5,nang,co,T,"Them vat bi thieu Cyclist tai khoang cach 21,0 m"
+1,L5,s02f39,28953,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 21,3 m"
+1,L5,s02f39,28954,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 18,7 m"
+1,L5,s02f39,28957,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 41,5 m"
+1,L5,s02f39,28958,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 20,7 m"
+1,L5,s02f39,28959,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 1,1 m"
+1,L5,s02f39,28960,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 39,3 m"
+1,L5,s02f39,28961,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 18,7 m"
+1,L5,s02f39,,Car,E,A,2,E5,chinh,co,T,"Them vat bi thieu Car tai khoang cach 34,7 m"
+1,L5,s03f45,28975,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 25,7 m"
+1,L5,s03f45,28976,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 20,7 m"
+1,L5,s03f45,28977,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 39,4 m"
+1,L5,s03f45,28978,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 1,4 m"
+1,L5,s03f45,,Cyclist,E,A,2,E5,nang,co,T,"Them vat bi thieu Cyclist tai khoang cach 8,3 m"
+1,L5,s04f36,28987,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 33,4 m"
+1,L5,s04f36,28991,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 25,5 m"
+1,L5,s04f36,28992,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 1,1 m"
+1,L5,s04f36,28993,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 25,7 m"
+1,L5,s04f36,,Truck,E,A,2,E5,nang,co,T,"Them vat bi thieu Truck tai khoang cach 28,9 m"
+1,L5,s05f34,28994,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 25,3 m"
+1,L5,s05f34,28999,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 38,7 m"
+1,L5,s05f34,29001,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 39,7 m"
+1,L5,s05f34,29003,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 25,5 m"
+1,L5,s05f34,29004,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 34,7 m"
+1,L5,s05f34,29005,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 30,6 m"
+1,L5,s05f34,29007,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 30,5 m"
+1,L5,s05f34,29009,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 45,6 m"
+1,L5,s05f34,29011,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 24,5 m"
+1,L5,s05f34,29013,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 21,0 m"
+1,L5,s05f34,29014,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 27,6 m"
+1,L5,s05f43,29019,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 45,0 m"
+1,L5,s05f43,29024,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 41,5 m"
+1,L5,s05f43,29026,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 42,7 m"
+1,L5,s05f43,29027,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 46,3 m"
+1,L5,s05f43,29029,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 40,4 m"
+1,L5,s05f43,29031,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 41,9 m"
+1,L5,s05f43,29032,Car,E,A,2,E4,chinh,co,PL,Doi lop tu Car sang Truck
+1,L5,s05f43,29034,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 41,0 m"
+1,L5,s05f43,29037,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 41,5 m"
+1,L5,s05f43,29038,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 37,5 m"
+1,L5,s05f43,29039,Car,E,A,2,E6,chinh,co,PL,"Xoa hop ma Car tai khoang cach 48,5 m"
+1,L5,s05f43,29071,Car,E,A,2,E2,chinh,co,T,"Chinh day z lech 0,88 m"
+1,L5,s05f43,29071,Car,E,A,2,E3,chinh,co,T,"Chinh kich thuoc lech 37,6%"
+1,L5,s05f43,29073,Car,E,A,2,E4,chinh,co,T,Doi lop tu Car sang Truck
+1,L5,s05f43,,Car,E,A,2,E5,chinh,co,T,"Them vat bi thieu Car tai khoang cach 41,9 m"
+1,L4,s01f41,28824,Pedestrian,D,A,3,E6,chinh,co,T,Xoa hop ma ve vao than cay tren cam01 (K1 bo lot)
+1,L4,s03f33,28853,Car,D,A,3,E6,chinh,co,T,Xoa hop ma ve vao bui cay do tren cam07 (K1 bo lot)
+1,L4,s03f33,28854,Cyclist,D,A,3,E6,chinh,co,T,"Xoa hop ma ve vao tru da va bui cay lo lung +0,58 m tren cam01 (K1 bo lot)"
+1,L4,s03f33,28856,Cyclist,D,A,3,E4,nang,co,T,Doi lop tu Cyclist sang Pedestrian vi nguoi di bo khong co xe tren cam08 (K1 bo lot)
+1,L4,s03f33,28856,Cyclist,D,A,3,E2,chinh,co,T,"Ha day hop cham via he tu lo lung +0,59 m tren cam08 (K1 bo lot)"
+1,L4,s03f33,28856,Cyclist,D,A,3,E3,chinh,co,T,"Chinh kich thuoc tu 2,00 m x 0,71 m ve 0,70 m x 0,70 m khop nguoi di bo (K1 bo lot)"
+1,L4,s03f33,28858,Cyclist,D,A,3,E6,chinh,co,T,"Xoa hop ma ve vao cot den va bui cay lo lung +0,94 m tren cam09 (K1 bo lot)"
+1,L4,s04f23,28881,Car,D,A,3,E2,chinh,co,T,"Ha day hop 0,35 m cham mat duong tren cam07 (truoc do lech +0,39 m, K1 bo lot)"
+1,L4,s04f23,28882,Car,D,A,3,E2,chinh,co,T,"Ha day hop tu lo lung +1,22 m xuong cham banh xe minivan trang tren cam05 (K1 bo lot)"
+1,L4,s05f28,28903,Car,D,A,3,E2,chinh,co,T,"Nang day hop len +0,25 m tu chim -0,43 m len sat mat duong tren cam05 (K1 bo lot)"
+1,L4,s05f28,28906,Car,D,A,3,E4,chinh,co,PL,Doi lop tu Car sang Truck cho xe van cho hang kin thung theo R-NhomTop1IT-05 tren cam06
+1,L4,s05f28,28907,Cyclist,D,A,3,E6,chinh,co,T,Xoa hop ma ve vao tu dien xam tren cam05 (K1 bo lot)
+1,L5,s01f46,,Cyclist,E,A,2,E5,nang,co,T,"Them vat bi thieu Cyclist tai khoang cach 24,5 m"
+1,L5,s01f46,,Cyclist,E,A,2,E5,nang,co,T,"Them vat bi thieu Cyclist tai khoang cach 25,2 m"
+1,L5,s03f45,,Cyclist,E,A,2,E5,nang,co,T,"Them vat bi thieu Cyclist tai khoang cach 13,8 m"
