@@ -103,11 +103,11 @@ Lưu ý khi làm K2 ở Vòng 1 (phần L4) và Vòng 2 (phần L5):
 
 ## 5) Phiếu theo dõi cải thiện cá nhân của A
 
-- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): (điền sau T5)
-- Hành động cải thiện cụ thể ở vòng 2: (điền sau T5)
-- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): (điền sau T5)
-- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: (điền sau T6)
-- Một việc đã làm tốt và một thay đổi thử ở vòng 2 (để ghi vào hồ sơ nhóm): (điền cuối buổi)
+- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): Ở vai K1 phần L5 (58 hộp), A bỏ lọt 11 lỗi trên 58 hộp (tương đương 1,90 lỗi bỏ lọt trên 10 hộp, gồm 5 lỗi E2 sai đáy z chiếm 45,5%, 3 lỗi E1 ngược đầu, 2 lỗi E6 hộp ma xe ego, 1 lỗi E3) và phát sinh 7 lỗi K1 gây thêm khi vẽ mới 3 hộp Cyclist ở s01f46 (đảo trục l/w và lệch yaw 90 độ)
+- Hành động cải thiện cụ thể ở vòng 2: Chạy bắt buộc cổng QC bằng tệp checks (8 luật) cho mọi phần việc A phụ trách (T phần L1 và K1 phần L4), kiểm tra view Side chạm sát nền đạt ngưỡng ĐX-02 (dưới hoặc bằng 0,20 m) và soi dấu X trắng trên ảnh chiếu 3D camera theo ĐX-03 trước khi bấm Save
+- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): Giảm tỷ lệ lỗi bị bỏ lọt ở vai K1 (phần L4) từ 1,90 lỗi trên 10 hộp xuống dưới hoặc bằng 0,50 lỗi trên 10 hộp và giảm số lỗi K1 gây thêm từ 7 xuống 0
+- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: (điền sau khi E hoàn tất K2 phần L4 và chốt audit_log_r2)
+- Một việc đã làm tốt và một thay đổi thử ở vòng 2: Đã xử lý sạch 10 ca lỗi ở L4 K2 vòng 1 (đưa checks_starter về 0 cờ) và áp dụng chiếu 7 ảnh camera kết hợp cổng QC 8 luật ở vòng 2 để bắt sạch hộp ma R_DARK và siết đáy ĐX-02
 
 ## 6) Bảng tự kiểm cuối buổi của A
 

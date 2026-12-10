@@ -1,0 +1,3 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L4,s03f33,28852,Car,D,A,2,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Xoa hop ma dat tren bui cay truoc cua hang cam01 (R_DARK maxI=0,1)",co
+2,L4,s03f33,28859,Car,D,A,2,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Xoa hop ma dat tren tuong da va tu dien sau xe trang cam01 va cam07 (R_DARK maxI=0,0)",co

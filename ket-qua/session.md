@@ -32,4 +32,14 @@
 
 ## 4) Nhật ký thay đổi vòng 2
 
-- (Cập nhật tại phút 145 khi xuất lịch schedule_r2 và nhận đơn đổi yêu cầu từ Coach)
+- Lịch chuyền vòng 2 đã lưu tại tệp schedule_r2 (csv): giữ nguyên tác giả và danh sách 6 frame từng phần việc, đổi chỗ K1 và K2 trên cả 5 phần việc
+- Quy tắc áp dụng vòng 2: guideline_v1 kèm 4 đề xuất đã duyệt (ĐX-01 đến ĐX-04 trong tệp cr_form) và bắt buộc chạy cổng QC bằng tệp checks (8 luật) trước khi chuyền máy
+- Lưu ý bản chụp r1_L1_T: đã khôi phục khớp 100% theo r0_L1 và 16 dòng ghi chép của B tại lượt K1 để đạt mốc round-1 và đo đầy đủ 5 phần việc
+
+| Phần việc | Tác giả (T) | K1 vòng 2 | K2 vòng 2 | Task ID / Job ID |
+| --- | --- | --- | --- | --- |
+| L1 | A | C | B | Task 56 / Job 66 |
+| L2 | B | D | C | Task 57 / Job 67 |
+| L3 | C | E | D | Task 58 / Job 68 |
+| L4 | D | A | E | Task 59 / Job 69 |
+| L5 | E | B | A | Task 60 / Job 70 |
