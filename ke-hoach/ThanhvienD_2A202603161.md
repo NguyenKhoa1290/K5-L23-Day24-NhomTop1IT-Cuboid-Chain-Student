@@ -3,8 +3,8 @@
 ## 1) Thông tin cá nhân và vai trò
 
 - Mã vai trong nhóm: D
-- Họ và tên: (điền họ và tên)
-- Mã học viên: (điền mã học viên)
+- Họ và tên: Phạm Văn Hùng
+- Mã học viên: 2A202603161
 - Vai phụ trách cố định: Script Lead (chọn cấu hình pre-label chung ở T2, phát triển tệp checks từ 6 luật trở lên, chạy đo recall và precision, viết báo cáo script, vận hành cổng QC vòng 2)
 - Phần việc tác giả phụ trách: L4 (6 frame thứ tư trong gói 30 frame của nhóm)
 - Máy chạy CVAT local cho L4: Máy D (địa chỉ http://localhost:8080)
@@ -99,16 +99,22 @@ Lưu ý khi làm K2 ở Vòng 1 (phần L2) và Vòng 2 (phần L3):
 
 ## 5) Phiếu theo dõi cải thiện cá nhân của D
 
-- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): (điền sau T5)
-- Hành động cải thiện cụ thể ở vòng 2: (điền sau T5)
-- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): (điền sau T5)
-- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: (điền sau T6)
-- Một việc đã làm tốt và một thay đổi thử ở vòng 2: (điền cuối buổi)
+Số liệu lấy từ `ket-qua/member_report_v0.md` (sau vòng 1) và `ket-qua/member_report_v1.md` (sau vòng 2).
+
+- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): ở vai tác giả L4 (81 hộp), lỗi hộp ma `E6` chiếm 5/12 lỗi mà K1 và K2 tìm được, tức 5/81 hộp = **6,17 lỗi E6/100 hộp**.
+- Hành động cải thiện cụ thể ở vòng 2: trước khi lưu, chạy cổng QC `checks.py` (8 luật). Mở camera kiểm mọi hộp có cờ, nhất là hộp Cyclist và Pedestrian sát hàng cây hoặc cột (`ĐX-01`). Ghi lý do giữ lại cho từng cờ.
+- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): giảm `E6` do tác giả để lại trên L4 từ 6,17 xuống **≤ 2,00 lỗi/100 hộp**. Công thức không đổi: số `E6` mà K1 và K2 tìm được ÷ số hộp L4 × 100.
+- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: **2,63 lỗi E6/100 hộp** (2/76, #28852 và #28859 ở s03f33, cả hai từ pre-label, do A tìm ở K1). Tỷ lệ đạt (6,17 − 2,63) / (6,17 − 2,00) = **84,9%**. Chưa đạt hẳn mục tiêu ≤ 2,00. Ngoài E6, K2 còn tìm thêm 2 lỗi E3 cắt nóc trên L4 (#28882, #28906), nên tổng lỗi L4 vòng 2 là 4/76 = 5,26 lỗi/100 hộp.
+- Một việc đã làm tốt và một thay đổi thử ở vòng 2:
+  - Làm tốt: ở lượt K2 phần L3, kết hợp cờ `checks.py` với mặt cắt bên và 7 camera, D tìm và sửa 7 lỗi (6 hộp ma E6, 1 hộp Car đặt lên người đi xe máy điện, E4) mà hai lượt trước để lọt. D cũng kiểm lại hướng đầu của hộp mới sửa bằng camera.
+  - Thay đổi thử: thêm bước xem **mặt cắt bên** (điểm theo chiều cao) cho mọi xe có cờ `R_CLUTTER`. Bài học từ L2 K1: cờ `R_CLUTTER` trên xe thật thường báo hộp bị cắt nóc (E3), không phải hộp ma. Từ đó D đề xuất luật `rule_roof` cho vòng sau (xem mục 8 của `ket-qua/script_report.md`).
 
 ## 6) Bảng tự kiểm cuối buổi của D
 
-- Tệp checks (py) có từ 6 luật trở lên, chạy trơn tru hết dữ liệu vòng 1 và vòng 2 không lỗi
-- Báo cáo script đo trên bản chụp T và K1 (không đo trên K2), đủ tử số và mẫu số, giải thích rõ giá trị null nếu có
-- Không commit ảnh BEV dựng ra khi kiểm tra cờ lên fork Public
-- Đã hoàn thành đủ 6 lượt gán và kiểm, xuất đủ 7 bản chụp của L4
-- Đã tham gia kiểm mẫu QC 5, hoàn thành Exit ticket cá nhân và nộp link fork Public lên LMS
+- [x] Tệp checks (py) có từ 6 luật trở lên, chạy trơn tru hết dữ liệu vòng 1 và vòng 2 không lỗi: `ket-qua/checks.py` có 8 luật, chạy không lỗi trên toàn bộ snapshot `r1_*` và `r2_*`.
+- [x] Báo cáo script đo trên bản chụp T và K1 (không đo trên K2), đủ tử số và mẫu số, giải thích rõ giá trị null nếu có: `ket-qua/script_report.md`, vòng 1 (0,544 / 0,202) và vòng 2 (0,250 / 0,054); null ở E4, E7, E8 và `R_OVERLAP` đã giải thích. Có thêm bảng cổng QC từng cờ cho 3 lượt của D ở vòng 2 (mục 9).
+- [x] Không commit ảnh BEV dựng ra khi kiểm tra cờ lên fork Public: ảnh BEV và camera chỉ để ở máy, không nằm trong `ket-qua/`.
+- [x] Đã hoàn thành đủ 6 lượt gán và kiểm, xuất đủ 7 bản chụp của L4: `r0_L4`, `r1_L4_T/K1/K2`, `r2_L4_T/K1/K2`. Các lượt của D: V1 L4 T, L3 K1, L2 K2; V2 L4 T, L2 K1, L3 K2.
+- [x] Đã tham gia kiểm mẫu QC 5: 12 hộp L5 (QC-49 đến QC-60) và quét frame s05f34 (QF-05). D soát lại 3 hộp có cờ và các hộp pre-label đã xóa trong 30 m, và đồng ý kết luận "không phát hiện E5".
+- [ ] Hoàn thành Exit ticket cá nhân: chờ Coach phát.
+- [ ] Nộp link fork Public lên LMS: sau khi A push `present.pdf`.

@@ -17,7 +17,7 @@
 | 1 | A | Nhóm trưởng (Nguyễn Đăng Khoa - 2A202603168), Điều phối lịch chuyền, đồng hồ, snapshot và nộp bài | L1 |
 | 2 | B | Guideline Owner (Guideline v0, v1, bảng mã lỗi, đề xuất đổi quy tắc) | L2 |
 | 3 | C | Audit Lead (gom nhật ký 2 vòng, báo cáo điểm yếu v0 và v1) | L3 |
-| 4 | D | Script Lead (pre-label chung, checks từ 6 luật trở lên, cổng QC) | L4 |
+| 4 | D | Script Lead (Phạm Văn Hùng - 2A202603161), pre-label chung, checks từ 6 luật trở lên, cổng QC | L4 |
 | 5 | E | QA Lead (nghiệm thu QC 5, quyết định lô, đối chiếu Gold) | L5 |
 
 ## 3) Bảng phần việc Vòng 1 và mã Task CVAT 3D

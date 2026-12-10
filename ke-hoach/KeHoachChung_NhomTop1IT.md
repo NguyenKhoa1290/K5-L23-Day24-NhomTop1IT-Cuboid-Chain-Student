@@ -17,7 +17,7 @@
 | A | Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng, Điều phối lịch chuyền, quản lý snapshot, kiểm tra cấu trúc và nộp bài | L1 (6 frame) | ThanhvienA_2A202603168 (md) |
 | B | (điền họ tên) | (điền mã học viên) | Guideline Owner (Phụ trách Guideline và Mã lỗi) | L2 (6 frame) | ThanhvienB_Mahocvien (md) |
 | C | (điền họ tên) | (điền mã học viên) | Audit Lead (Phụ trách Nhật ký kiểm và Báo cáo điểm yếu) | L3 (6 frame) | ThanhvienC_Mahocvien (md) |
-| D | (điền họ tên) | (điền mã học viên) | Script Lead (Phụ trách Pre-label chung, Script kiểm lỗi và Cổng QC) | L4 (6 frame) | ThanhvienD_Mahocvien (md) |
+| D | Phạm Văn Hùng | 2A202603161 | Script Lead (Phụ trách Pre-label chung, Script kiểm lỗi và Cổng QC) | L4 (6 frame) | ThanhvienD_2A202603161 (md) |
 | E | (điền họ tên) | (điền mã học viên) | QA Lead (Phụ trách Nghiệm thu QC 5 và Đối chiếu Gold) | L5 (6 frame) | ThanhvienE_Mahocvien (md) |
 
 Quy ước sử dụng mã học viên và mã vai:
