@@ -16,6 +16,8 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s05f04,28549,Car,A,B,2,E2,chinh,co,PL,"[R-NhomTop1IT-04] Day lo lung +0.35 m (bot=-1.43 vs gz=-1.78) -> ha z=-1.05"
 1,L1,s05f04,28551,Car,A,B,2,E2,chinh,co,PL,"[R-NhomTop1IT-04] Day lo lung +0.33 m (bot=-1.89 vs gz=-2.22) -> ha z=-1.38"
 1,L2,s05f12,29068,Truck,B,C,2,E1,nang,co,T,hướng yaw hộp 180.0° lệch 90.9° so với đầu xe thực tế (89.1°) ở view Top và camera; đã xoay lại về 89.1° và chỉnh kích thước 5.21x2.15x2.33 m
+1,L2,s03f16,,Cyclist,B,D,3,E5,nang,co,T,người áo mưa vàng lái xe ở vạch qua đường ~21 m (camera cam01) không có hộp; r0 #28638 sai lớp bị xóa; đã thêm
+1,L2,s03f16,,Cyclist,B,D,3,E5,nang,co,T,người lái xe sau cột đèn cạnh người áo vàng ~21 m không có hộp; đã thêm occluded=1
 1,L3,s05f18,29063,Truck,C,D,2,E3,chinh,co,T,rộng 4.07 m vượt cụm điểm (thực ~2.6 m) ở view Top; thu về 2.60 m giữ mép gần
 1,L3,s03f53,29061,Bus,C,D,2,E3,chinh,co,T,rộng 3.89 m (bus 2.5-2.6 m); mép gần khớp điểm; thu về 2.55 m
 1,L3,s02f27,29051,Car,C,D,2,E3,chinh,co,T,van chở người rộng 2.66 m cao 2.04 m; cụm điểm rộng ~1.95 m cao ~1.92 m; sửa 2.00 x 1.95
