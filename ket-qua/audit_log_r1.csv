@@ -1,0 +1,9 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L3,s05f18,29063,Truck,C,D,2,E3,chinh,co,T,rộng 4.07 m vượt cụm điểm (thực ~2.6 m) ở view Top; thu về 2.60 m giữ mép gần
+1,L3,s03f53,29061,Bus,C,D,2,E3,chinh,co,T,rộng 3.89 m (bus 2.5-2.6 m); mép gần khớp điểm; thu về 2.55 m
+1,L3,s02f27,29051,Car,C,D,2,E3,chinh,co,T,van chở người rộng 2.66 m cao 2.04 m; cụm điểm rộng ~1.95 m cao ~1.92 m; sửa 2.00 x 1.95
+1,L3,s01f36,28718,Cyclist,C,D,2,E6,chinh,co,PL,hộp nằm trên hàng cây hoa; camera không có người đi xe
+1,L3,s01f36,28721,Cyclist,C,D,2,E6,chinh,co,PL,hộp ở bãi xe đạp dựng cạnh gốc cây; không có người lái (guideline: không vẽ)
+1,L3,s02f27,28728,Cyclist,C,D,2,E6,chinh,co,PL,hộp trùng biển quảng cáo nhà chờ xe buýt; không có xe
+1,L3,s05f18,,Car,C,D,2,E5,nang,co,T,xe con trắng sau hàng rào cây ~16 m (206 điểm; thấy trên camera) bị xóa ở lượt T; đã thêm lại occluded=1
+1,L2,s05f12,29068,Truck,B,C,2,E1,nang,co,T,hướng yaw hộp 180.0° lệch 90.9° so với đầu xe thực tế (89.1°) ở view Top và camera; đã xoay lại về 89.1° và chỉnh kích thước 5.21x2.15x2.33 m
