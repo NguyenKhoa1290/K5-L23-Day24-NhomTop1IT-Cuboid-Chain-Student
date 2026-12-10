@@ -1,0 +1,7 @@
+round,lat,reviewer,frame,snapshot_reviewed,cameras_checked,result,limitation,annotation_changed
+1,L3,E,s01f36,r1_L3_K1.csv,cam01;cam03;cam05,no_high_confidence_issue,Visual cross-check only; crowded overlay callouts make some IDs difficult to read,no
+1,L3,E,s02f27,r1_L3_K1.csv,cam01;cam03;cam05,no_high_confidence_issue,Visual cross-check only; crowded overlay callouts make some IDs difficult to read,no
+1,L3,E,s03f22,r1_L3_K1.csv,cam01;cam03;cam05,no_high_confidence_issue,Visual cross-check only; crowded overlay callouts make some IDs difficult to read,no
+1,L3,E,s03f53,r1_L3_K1.csv,cam01;cam03;cam05,no_high_confidence_issue,Bus 29061 callout and class are consistent; visual cross-check only,no
+1,L3,E,s04f17,r1_L3_K1.csv,cam01;cam03;cam05,no_high_confidence_issue,Visual cross-check only; crowded overlay callouts make some IDs difficult to read,no
+1,L3,E,s05f18,r1_L3_K1.csv,cam01;cam03;cam05,no_high_confidence_issue,Truck 29063 callout and class are consistent; visual cross-check only,no
