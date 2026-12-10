@@ -23,7 +23,7 @@
 |---|---|---|---|
 | Recall | 56 lỗi audit có cờ khớp | 103 lỗi audit đối chiếu được | **0,544** |
 | Precision tối thiểu | 56 cờ khớp audit | 277 cờ | **0,202** |
-| Dòng audit ngoài mẫu | 9 dòng E5 (thiếu vật, không có hộp để gắn cờ) và 1 dòng E2 có ID không nằm trong snapshot tương ứng | | không tính |
+| Dòng audit ngoài mẫu | 11 dòng E5 (thiếu vật, không có hộp để gắn cờ) và 1 dòng E2 có ID không nằm trong snapshot tương ứng | | không tính |
 
 Snapshot đã chạy: `r1_L1..L5_T.csv` và `r1_L1..L5_K1.csv` (10 tệp).
 
