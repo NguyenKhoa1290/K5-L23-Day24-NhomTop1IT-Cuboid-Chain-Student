@@ -1,4 +1,4 @@
-# Báo cáo script kiểm lỗi · Nhóm NhomTop1IT · Vòng 1
+# Báo cáo script kiểm lỗi · Nhóm NhomTop1IT · Vòng 1 và Vòng 2
 
 - Phụ trách: D (Script Lead). Tệp luật: `ket-qua/checks.py` (8 luật `rule_*`).
 - Đo bằng `scripts/script_eval.py --round 1` trên snapshot **T và K1** (không đo trên K2).
@@ -84,10 +84,51 @@ python scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snaps
 - `R_DAY` và `R_DARK` gây nhiều cờ nhầm nhất. Đề xuất ở vòng 2: chỉ ước lượng mặt đất từ điểm nằm trên mặt đường, hoặc nâng ngưỡng cho hộp ở xa hơn 35 m (cần qua `cr_form` nếu đổi quy tắc).
 - Cổng QC vòng 2: chạy `python ket-qua/checks.py <snapshot vừa lưu> --data-vf ... --out ket-qua/flags.csv` trước khi chuyền máy.
 
-## 8. Vòng 2 (điền sau T6)
+## 8. Vòng 2
+
+Đo bằng `scripts/script_eval.py --round 2 --schedule ket-qua/schedule_r2.csv` với **cùng `checks.py`** của vòng 1 (không chỉnh ngưỡng giữa hai vòng). Dữ liệu: `audit_log_r2.csv` (28 dòng). Số đo trong `ket-qua/script_eval_r2.json`, danh sách cờ trong `ket-qua/flags_eval_r2.csv`.
 
 | Chỉ số | Vòng 1 | Vòng 2 |
 |---|---|---|
-| Recall | | |
-| Precision tối thiểu | | |
-| Số cờ còn lại sau cổng QC | | |
+| Recall | 56/103 = **0,544** | 7/28 = **0,250** |
+| Precision tối thiểu | 56/277 = **0,202** | 7/130 = **0,054** |
+| Cờ trên snapshot T và K1 | 277 | 130 |
+| Cờ còn lại sau cổng QC (chạy trên snapshot K2) | 99 cờ / 383 hộp (`r1_L*_K2`) | 53 cờ / 363 hộp (`r2_L*_K2`, bản v1) |
+
+Cờ còn lại trên bản v1 theo phần việc: L1 15, L2 14, L3 15, L4 3, L5 6. Ở các lượt D kiểm (L2 K1, L3 K2, L4 T), D xem từng cờ trên BEV, mặt cắt bên và camera. Các cờ giữ lại là xe thật sau hàng rào cây, xe ở xa thưa điểm, người ở trạm xe buýt. Cờ của các lượt khác do người kiểm lượt đó quyết định.
+
+### Theo mã lỗi (vòng 2)
+
+| Mã | Audit | Cờ | Khớp | Recall | Precision tối thiểu |
+|---|---|---|---|---|---|
+| E6 | 8 | 104 | 7 | 7/8 = 0,875 | 7/104 = 0,067 |
+| E3 | 15 | 0 | 0 | 0/15 = 0,000 | null (không có cờ) |
+| E2 | 4 | 10 | 0 | 0/4 = 0,000 | 0/10 = 0,000 |
+| E4 | 1 | 0 | 0 | 0/1 = 0,000 | null |
+| E1 | 0 | 16 | 0 | null (không có lỗi) | 0/16 = 0,000 |
+
+### Vì sao recall vòng 2 giảm
+
+1. **Loại lỗi đổi.** Vòng 1 có nhiều hộp ma (E6 49/103) và đáy sai (E2 20/103), là hai loại bộ luật bắt tốt. Sau khi áp ĐX-01 và ĐX-02, vòng 2 gần như hết hai loại này. Lỗi còn lại chủ yếu là **E3 cắt nóc** (15/28): khi hạ đáy hộp xuống đất theo ĐX-02 mà giữ nguyên `h`, nóc hộp thấp hơn nóc xe 0,23–0,43 m.
+2. **`R_SIZE` không thấy lỗi cắt nóc.** Nó chỉ so `h` với Bảng 4.3 nới ±15% (Car 1,19–2,42 m). Hộp `h = 1,45 m` vẫn nằm trong khoảng, dù thấp hơn xe thật 20%. Lỗi nằm ở **tương quan giữa hộp và điểm**, không ở kích thước tuyệt đối.
+3. **E6 vẫn bắt tốt:** 7/8, gồm 5/6 hộp ma ở L3 lượt K2 và 2/2 hộp ma ở L4 lượt K1. Hộp duy nhất bị sót (L3 #29201, Cyclist trên bụi cây thưa điểm) không có cờ nào; D tìm ra khi xem camera.
+
+### Bài học về `R_CLUTTER`
+
+Nhánh "nhiều điểm ngay trên nóc" của `R_CLUTTER` được viết để bắt hộp ma dưới tán cây (E6). Ở vòng 2, nó lại gắn cờ đúng các hộp **bị cắt nóc**: L2 #28613, #28690 và L4 #28882 đều có cờ `R_CLUTTER` trước khi người kiểm sửa thành E3. Người kiểm (trong đó có D) đã đọc các cờ này là "nghi hộp ma", thấy xe thật nên bỏ qua, và bỏ sót lỗi E3. **Cùng một tín hiệu có thể là hai lỗi khác nhau.** Khi `R_CLUTTER` gắn cờ một xe thật, phải xem tiếp mặt cắt bên để kiểm nóc hộp.
+
+### Đề xuất luật cho vòng sau (chưa đưa vào `checks.py`)
+
+`rule_roof` (E3): gắn cờ Car/Truck/Bus khi có ≥ 5 điểm trong 90% mặt bằng hộp, nằm trong 0,6 m ngay trên nóc, và phân vị 98% độ cao của chúng cao hơn nóc > 0,15 m.
+
+| Thử trên | Cờ | Khớp E3 audit vòng 2 |
+|---|---|---|
+| Snapshot T và K1 vòng 2 (644 hộp xe) | 68 | 14/15 (recall E3 0,93; precision tối thiểu 14/68 = 0,21) |
+
+Luật này được thiết kế **sau khi** đã xem audit vòng 2, nên số trên là lạc quan và không được tính vào số đo chính thức. Nhóm giữ `checks.py` như vòng 1 để hai vòng so sánh được với nhau. Vòng sau cần đo lại luật này trên dữ liệu mới.
+
+### Cách chạy lại (vòng 2)
+
+```sh
+python scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r2.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule_r2.csv --data-vf "DUONG_DAN_DATA_VF" --round 2 --flags-out ket-qua/flags_eval_r2.csv --out ket-qua/script_eval_r2.json
+```
