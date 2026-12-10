@@ -1,0 +1,7 @@
+round,lat,reviewer,frame,snapshot_reviewed,cameras_checked,result,limitation,annotation_changed
+1,L4,E,s01f41,r1_L4_T.csv,cam01;cam03;cam05,no_high_confidence_issue,Point-cloud and Top/Side views too dark for reliable 3D cross-check,no
+1,L4,E,s02f32,r1_L4_T.csv,cam03,no_high_confidence_issue,Other camera views not checked; point-cloud and Top/Side views too dark,no
+1,L4,E,s03f33,r1_L4_T.csv,cam03,no_high_confidence_issue,Other camera views not checked; point-cloud and Top/Side views too dark,no
+1,L4,E,s04f23,r1_L4_T.csv,cam03,no_high_confidence_issue,Some vehicles at image edges; point-cloud and Top/Side views too dark,no
+1,L4,E,s04f46,r1_L4_T.csv,cam03,no_high_confidence_issue,Other camera views not checked; point-cloud and Top/Side views too dark,no
+1,L4,E,s05f28,r1_L4_T.csv,cam01;cam03;cam05,no_high_confidence_issue,Edge-clipped vehicles not clearly misprojected; point-cloud and Top/Side views too dark,no
