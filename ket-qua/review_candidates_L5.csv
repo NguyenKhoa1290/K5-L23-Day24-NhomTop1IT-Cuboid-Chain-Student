@@ -1,0 +1,11 @@
+frame,id,class,dimension,value_m,reference_tolerance_range_m,status,note
+s01f46,28941,Car,l,3.4858,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s02f39,28948,Car,l,3.4963,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s02f39,28953,Car,l,3.4059,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s02f39,28953,Car,w,1.6027,1.615-2.205,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s02f39,28960,Car,l,3.4794,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s03f45,28966,Car,l,3.6051,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s05f34,28994,Car,l,3.5193,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s05f34,29016,Car,w,1.6115,1.615-2.205,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s05f43,29029,Car,l,3.4445,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
+s05f43,29033,Car,l,3.4752,3.610-5.565,needs_visual_review,Below generic Car lower range after 5% tolerance; not confirmed error
