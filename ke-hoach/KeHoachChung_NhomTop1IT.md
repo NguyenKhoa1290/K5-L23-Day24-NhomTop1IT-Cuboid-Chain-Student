@@ -5,7 +5,7 @@
 - Tên kho lưu trữ mẫu: K5-L23-Day24-NhomTop1IT-Cuboid-Chain-Student
 - Tên fork Public khi nộp bài: K5-Level-DAY24-NhomTop1IT-CuboidChain (thay Level bằng mã lớp, viết liền không dấu, mở chế độ Public và mời đủ 5 thành viên làm collaborator)
 - Mã nhóm: NhomTop1IT
-- Lớp: (điền mã lớp)
+- Lớp: K5-L23
 - Mã SEED của nhóm: 210
 - Quy mô gói dữ liệu: 30 frame (6 frame mỗi thành viên), chia thành 5 phần việc từ L1 đến L5
 - Thời lượng thực hành: 240 phút (từ 14:00 đến 18:00)
@@ -14,7 +14,7 @@
 
 | Mã vai | Họ và tên | Mã học viên | Chức vụ và vai phụ trách cố định | Phần việc tác giả | Tệp kế hoạch riêng |
 | --- | --- | --- | --- | --- | --- |
-| A | (điền họ tên) | (điền mã học viên) | Nhóm trưởng, Điều phối lịch chuyền, quản lý snapshot, kiểm tra cấu trúc và nộp bài | L1 (6 frame) | ThanhvienA_Mahocvien (md) |
+| A | Nguyễn Đăng Khoa | 2A202603168 | Nhóm trưởng, Điều phối lịch chuyền, quản lý snapshot, kiểm tra cấu trúc và nộp bài | L1 (6 frame) | ThanhvienA_2A202603168 (md) |
 | B | (điền họ tên) | (điền mã học viên) | Guideline Owner (Phụ trách Guideline và Mã lỗi) | L2 (6 frame) | ThanhvienB_Mahocvien (md) |
 | C | (điền họ tên) | (điền mã học viên) | Audit Lead (Phụ trách Nhật ký kiểm và Báo cáo điểm yếu) | L3 (6 frame) | ThanhvienC_Mahocvien (md) |
 | D | (điền họ tên) | (điền mã học viên) | Script Lead (Phụ trách Pre-label chung, Script kiểm lỗi và Cổng QC) | L4 (6 frame) | ThanhvienD_Mahocvien (md) |

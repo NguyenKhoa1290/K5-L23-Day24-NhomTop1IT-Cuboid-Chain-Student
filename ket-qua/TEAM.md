@@ -21,3 +21,5 @@ Dùng mã vai A đến E thống nhất theo từng vòng, T là tác giả, K1 
 | Nghiệm thu QC 5 | E |
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2, đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm
+
+- Thành viên A (Nguyễn Đăng Khoa - 2A202603168): Đã điều phối đủ 35 snapshot, xử lý sạch 10 ca lỗi ở L4 K2 vòng 1 và tổng hợp present (pdf) 5 slide, ở vòng 2 áp dụng cổng QC 8 luật kết hợp chiếu 7 camera giúp giảm lỗi K1 bỏ lọt từ 1,90 xuống 0,27 lỗi trên 10 hộp và lỗi K1 gây thêm từ 7 xuống 0 (đạt 100% mục tiêu)
