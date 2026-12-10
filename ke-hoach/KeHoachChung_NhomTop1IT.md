@@ -6,7 +6,7 @@
 - Tên fork Public khi nộp bài: K5-Level-DAY24-NhomTop1IT-CuboidChain (thay Level bằng mã lớp, viết liền không dấu, mở chế độ Public và mời đủ 5 thành viên làm collaborator)
 - Mã nhóm: NhomTop1IT
 - Lớp: (điền mã lớp)
-- Mã phiên và SEED: (điền khi Coach công bố đầu giờ)
+- Mã SEED của nhóm: 210
 - Quy mô gói dữ liệu: 30 frame (6 frame mỗi thành viên), chia thành 5 phần việc từ L1 đến L5
 - Thời lượng thực hành: 240 phút (từ 14:00 đến 18:00)
 
