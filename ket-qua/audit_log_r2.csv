@@ -7,6 +7,11 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s02f52,28613,Car,B,C,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe +0.22 m (h=1.40 m; R_CLUTTER); tang h len 1.65 m giu day -2.05 m (1104->1672 diem; het co)",co
 2,L2,s04f09,28647,Car,B,C,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc SUV +0.33 m (h=1.45 m thieu ~20%); tang h len 1.82 m giu day -2.36 m (246->338 diem)",khong
 2,L2,s05f12,28690,Car,B,C,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc SUV +0.30 m (h=1.50 m thieu ~18%; R_CLUTTER); tang h len 1.84 m giu day -2.11 m (189->234 diem)",co
+2,L3,s05f18,28791,Car,C,E,2,E3,chinh,co,T,"[R-NhomTop1IT-04][DX-02] Sau khi ha day -0.30 m hop cat noc SUV +0.29 m (h=1.49 m thieu 17.2%); tang h len 1.80 m giu day -1.68 m",khong
+2,L3,s03f22,28742,Car,C,E,2,E2,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Day hop lo lung +0.30 m (bot=-1.14 vs gz=-1.43); keo day xuong -1.38 m (h=1.88 m) dat nguong <=0.20 m",khong
+2,L3,s05f18,28794,Car,C,E,2,E2,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Day hop lo lung +0.30 m (bot=-1.87 vs gz=-2.17); keo day xuong -2.13 m (h=1.76 m) dat nguong <=0.20 m",khong
+2,L4,s04f23,28882,Car,D,E,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc minivan +0.24 m (h=1.95 m; R_CLUTTER); tang h len 2.20 m giu day -1.82 m (het co R_CLUTTER)",co
+2,L4,s05f28,28906,Truck,D,E,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Van cho hang kin thung sau doi lop sang Truck van giu h=1.49 m cat noc +0.30 m (75 diem); tang h len 1.82 m giu day -1.47 m",khong
 2,L1,s01f09,28462,Car,A,B,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe +0.29 m sau khi ha day (h=1.46 m, thieu 22 diem noc); tang h len 1.78 m giu day -1.59 m (55->77 diem)",khong
 2,L1,s03f04,28515,Car,A,B,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc SUV +0.43 m sau khi ha day (h=1.59 m, thieu 427 diem noc); tang h len 2.02 m giu day -1.73 m (1950->2377 diem)",khong
 2,L1,s04f01,28537,Car,A,B,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe +0.23 m (h=1.51 m, thieu 105 diem noc; bi co R_HEADING); tang h len 1.75 m giu day -1.83 m (609->714 diem; het co)",co
