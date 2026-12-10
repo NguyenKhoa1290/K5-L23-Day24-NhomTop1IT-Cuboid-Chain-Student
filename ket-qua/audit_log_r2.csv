@@ -1,3 +1,9 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
 2,L4,s03f33,28852,Car,D,A,2,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Xoa hop ma dat tren bui cay truoc cua hang cam01 (R_DARK maxI=0,1)",co
 2,L4,s03f33,28859,Car,D,A,2,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Xoa hop ma dat tren tuong da va tu dien sau xe trang cam01 va cam07 (R_DARK maxI=0,0)",co
+2,L1,s01f54,28483,Car,A,C,2,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe sau khi ha day (h=1.47 m chi con 3 diem; R_PTS); tang h len 1.85 m giu day -1.86 m (25 diem; het co R_PTS)",co
+2,L1,s04f01,28529,Car,A,C,2,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc SUV +0.30 m (h=1.50 m thieu ~18%; R_CLUTTER); tang h len 1.84 m giu day -1.77 m (3497->5559 diem; het co)",co
+2,L1,s05f04,28549,Car,A,C,2,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc SUV +0.35 m (h=1.44 m thieu ~22%; R_CLUTTER); tang h len 1.85 m giu day -1.77 m (2811->5650 diem; het co)",co
+2,L2,s02f52,28613,Car,B,C,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe +0.22 m (h=1.40 m; R_CLUTTER); tang h len 1.65 m giu day -2.05 m (1104->1672 diem; het co)",co
+2,L2,s04f09,28647,Car,B,C,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc SUV +0.33 m (h=1.45 m thieu ~20%); tang h len 1.82 m giu day -2.36 m (246->338 diem)",khong
+2,L2,s05f12,28690,Car,B,C,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc SUV +0.30 m (h=1.50 m thieu ~18%; R_CLUTTER); tang h len 1.84 m giu day -2.11 m (189->234 diem)",co
