@@ -17,3 +17,13 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L1,s04f01,28537,Car,A,B,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe +0.23 m (h=1.51 m, thieu 105 diem noc; bi co R_HEADING); tang h len 1.75 m giu day -1.83 m (609->714 diem; het co)",co
 2,L1,s04f01,28539,Car,A,B,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe +0.31 m (h=1.61 m, thieu 58 diem noc); tang h len 1.94 m giu day -1.26 m (310->368 diem)",khong
 2,L1,s05f04,28551,Car,A,B,3,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Hop cat noc xe +0.23 m (h=1.66 m, thieu 44 diem noc); tang h len 1.92 m giu day -2.21 m (294->338 diem)",khong
+2,L3,s01f36,29187,Car,C,D,3,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Hop ma tren hang rao cay va xe dap dung trong; cam08 khong co xe con (R_CLUTTER); xoa",co
+2,L3,s01f36,29191,Car,C,D,3,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Hop ma tren mat hang rao cay thang dai hon 7 m; cam05 chi co bon cay (R_DARK); xoa",co
+2,L3,s02f27,29200,Cyclist,C,D,3,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Cyclist tren bon cay canh cot den; cam08 khong co nguoi (R_CLUTTER); xoa",co
+2,L3,s02f27,29201,Cyclist,C,D,3,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Cyclist giua cot va bien nha cho; cam08 khong co nguoi, diem thua kieu bui cay; xoa",khong
+2,L3,s03f22,29215,Car,C,D,3,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Hop ma tren bui cay tron o dai phan cach; cam06 khong co xe (R_CLUTTER, R_DARK); xoa",co
+2,L3,s03f22,29216,Car,C,D,3,E4,chinh,co,PL,"[R-NhomTop1IT-05] Hop Car dat len day xe may dien co nguoi ngoi (cam07); doi lop Cyclist, thu hop 1.80x0.80x1.60 m quanh nguoi + xe, day cham dat; xoay yaw 300 do (dau xe sang trai anh cam07, theo DX-03)",co
+2,L3,s03f53,29229,Car,C,D,3,E6,chinh,co,PL,"[R-NhomTop1IT-02][DX-01] Hop ma tren mat bon cay cao ~0.5 m; cam05 khong co xe (R_DAY, R_DARK); xoa",co
+2,L5,s01f46,28938,Car,E,B,2,E3,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Sau khi ha day hop cat 11 diem noc (h=1.49 m); tang h len 1.72 m giu day -1.81 m",khong
+2,L5,s05f43,29071,Car,E,B,2,E2,chinh,co,T,"[R-NhomTop1IT-04][DX-02] Day hop lo lung +0.21 m (bot=-1.51 vs gz=-1.72); ha z -0.18 m xuong bot=-1.69 m dat <=0.20 m",khong
+2,L5,s01f46,29077,Cyclist,E,A,3,E2,chinh,co,PL,"[R-NhomTop1IT-04][DX-02] Day hop chim -0.24 m (bot=-1.35 vs gz=-1.11); nang z +0.18 m len bot=-1.17 m dat <=0.20 m",khong
