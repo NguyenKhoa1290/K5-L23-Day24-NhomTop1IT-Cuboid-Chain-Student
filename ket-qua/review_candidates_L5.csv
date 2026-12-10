@@ -1,11 +1,11 @@
 frame,id,class,dimension,value_m,reference_tolerance_range_m,review_status,review_note
-s01f46,28941,Car,l,3.4858,3.610-5.565,reviewed_no_obvious_mismatch,Cam03 projection overlaps a distant vehicle; exact dimensions cannot be confirmed from this view; annotation unchanged
-s02f39,28948,Car,l,3.4963,3.610-5.565,reviewed_no_obvious_mismatch,Cam03 projection overlaps a roadway vehicle; compact-car size is plausible; annotation unchanged
-s02f39,28953,Car,l,3.4059,3.610-5.565,reviewed_no_obvious_mismatch,Vehicle is small in Cam03; no definite projection mismatch; annotation unchanged
-s02f39,28953,Car,w,1.6027,1.615-2.205,reviewed_no_obvious_mismatch,Vehicle is small in Cam03; no definite projection mismatch; annotation unchanged
-s02f39,28960,Car,l,3.4794,3.610-5.565,reviewed_no_obvious_mismatch,Cam03 projection shows no definite mismatch; exact dimensions cannot be confirmed from this view; annotation unchanged
-s03f45,28966,Car,l,3.6051,3.610-5.565,needs_manual_confirmation,Cam03 projection is partly overlapped by neighboring vehicles; fit cannot be judged confidently; annotation unchanged
-s05f34,28994,Car,l,3.5193,3.610-5.565,reviewed_no_obvious_mismatch,Cam03 projection overlaps a distant roadway vehicle; exact dimensions cannot be confirmed from this view; annotation unchanged
-s05f34,29016,Car,w,1.6115,1.615-2.205,needs_lidar_confirmation,Center is 0.43 m from origin and Cam03 cuboid projection spans most of the view; check point cloud for possible false positive or center error; annotation unchanged
-s05f43,29029,Car,l,3.4445,3.610-5.565,reviewed_no_obvious_mismatch,Cam03 projection shows no definite mismatch; annotation unchanged
-s05f43,29033,Car,l,3.4752,3.610-5.565,reviewed_no_obvious_mismatch,Cam03 projection shows no definite mismatch; exact dimensions cannot be confirmed from this view; annotation unchanged
+s01f46,28941,Car,l,3.4858,3.610-5.565,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length using Top/Side/Front point-cloud views; annotation unchanged
+s02f39,28948,Car,l,3.4963,3.610-5.565,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length using Top/Side/Front point-cloud views; annotation unchanged
+s02f39,28953,Car,l,3.4059,3.610-5.565,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length and width using Top/Side/Front point-cloud views; annotation unchanged
+s02f39,28953,Car,w,1.6027,1.615-2.205,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length and width using Top/Side/Front point-cloud views; annotation unchanged
+s02f39,28960,Car,l,3.4794,3.610-5.565,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length using Top/Side/Front point-cloud views; annotation unchanged
+s03f45,28966,Car,l,3.6051,3.610-5.565,partly_obscured_needs_manual_review,Cam03 projection is partly overlapped by neighboring vehicles; use Top/Side/Front to confirm extent; annotation unchanged
+s05f34,28994,Car,l,3.5193,3.610-5.565,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length using Top/Side/Front point-cloud views; annotation unchanged
+s05f34,29016,Car,w,1.6115,1.615-2.205,priority_point_cloud_review,Center is 0.43 m from origin and projected cuboid spans most of the camera view; inspect point-cloud occupancy and center before deciding; annotation unchanged
+s05f43,29029,Car,l,3.4445,3.610-5.565,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length using Top/Side/Front point-cloud views; annotation unchanged
+s05f43,29033,Car,l,3.4752,3.610-5.565,camera_review_dimensions_unconfirmed,Cam03 projection was inspected; verify length using Top/Side/Front point-cloud views; annotation unchanged
