@@ -3,12 +3,12 @@
 ## 1) Thông tin cá nhân và vai trò
 
 - Mã vai trong nhóm: B
-- Họ và tên: (điền họ và tên)
-- Mã học viên: (điền mã học viên)
+- Họ và tên: Bùi Văn Thắng
+- Mã học viên: 2A202603150
 - Vai phụ trách cố định: Guideline Owner (giữ Guideline v0 và v1, chốt bảng mã lỗi, quản lý đề xuất đổi quy tắc và changelog)
 - Phần việc tác giả phụ trách: L2 (6 frame tiếp theo trong gói 30 frame của nhóm)
 - Máy chạy CVAT local cho L2: Máy B (địa chỉ http://localhost:8080)
-- Tài khoản CVAT local: (điền tên đăng nhập, không ghi mật khẩu vào tệp này)
+- Tài khoản CVAT local: (không lưu thông tin đăng nhập lên kho Public)
 
 ## 2) Lịch dây chuyền gán và kiểm chéo của B
 
@@ -98,15 +98,21 @@ Lưu ý khi làm K2 ở Vòng 1 (phần L5) và Vòng 2 (phần L1):
 
 ## 5) Phiếu theo dõi cải thiện cá nhân của B
 
-- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): (điền sau T5)
-- Hành động cải thiện cụ thể ở vòng 2: (điền sau T5)
-- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): (điền sau T5)
-- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: (điền sau T6)
-- Một việc đã làm tốt và một thay đổi thử ở vòng 2: (điền cuối buổi)
+Số liệu đối chiếu trực tiếp từ `ket-qua/member_report_v0.md` (sau vòng 1) và `ket-qua/member_report_v1.md` (sau vòng 2).
+
+- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): ở vai tác giả L2 (71 hộp), còn 3 lỗi mức nặng (2 lỗi `E5` thiếu `Cyclist` ở `s03f16` ~21 m và 1 lỗi `E1` ngược đầu `90,9°` ở `s05f12`), bằng **4,23 lỗi nặng/100 hộp**.
+- Hành động cải thiện cụ thể ở vòng 2: quét đủ 7 ảnh camera trong bán kính `≤ 30 m` (`ĐX-04`), soi dấu `X trắng` hướng đầu trên 3D camera (`ĐX-03`) và chạy bắt buộc cổng QC `checks.py` (8 luật) trước khi lưu `r2_L2_T.csv`.
+- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): giảm tỷ lệ lỗi nặng (`E1 + E5`) trên L2 từ 4,23 xuống **≤ 1,35 lỗi nặng/100 hộp** (tối đa 1 lỗi nặng, mục tiêu 0), đo theo cùng công thức (số lỗi nặng K1+K2 tìm được ÷ số hộp L2 × 100).
+- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: **0,00 lỗi nặng/100 hộp** (0/73 trên L2; tổng lỗi `nguon_loi = T` trên L2 cũng bằng 0/73; chỉ còn 3 lỗi `E3` cắt nóc từ `PL` được C bắt ở K2). Tỷ lệ đạt mục tiêu: `(4,23 − 0,00) / (4,23 − 1,35)` cắt ngưỡng về **100,0% (`1,000`)**. Ở vai kiểm chéo vòng 2: K1 trên L5 chỉ bỏ lọt 1 lỗi `E2` (`0,18` lỗi/10 hộp) và `0` lỗi gây thêm; K2 trên L1 bắt được `5` lỗi `E3` cắt nóc (`#28462, #28515, #28537, #28539, #28551`).
+- Một việc đã làm tốt và một thay đổi thử ở vòng 2:
+  - Làm tốt: hoàn thiện `guideline_v0.md`, `cr_form.csv` (4 đề xuất `ĐX-01` đến `ĐX-04` dựa trên số liệu audit vòng 1, 4/4 `da_duyet`), `guideline_v1.md` kèm changelog; ở L5 K2 vòng 1 bắt 18 lỗi (gồm 7 lỗi do K1 gây thêm trên 3 hộp `Cyclist`) và ở L1 K2 vòng 2 bắt 5 lỗi `E3` cắt nóc.
+  - Thay đổi áp dụng ở vòng 2 và tiếp tục duy trì: quét đủ 7 camera `≤ 30 m` + cổng QC 8 luật trước khi chuyền máy đã xóa sạch lỗi nặng trên L2 (`4,23 → 0,00`); khi hạ đáy hộp theo `ĐX-02` (`≤ 0,20 m`) cần kiểm tra đồng thời mặt cắt bên theo cụm điểm mái xe để không phát sinh lỗi `E3` cắt nóc.
 
 ## 6) Bảng tự kiểm cuối buổi của B
 
-- Guideline v0 tối đa 1 trang, đủ 5 lớp và ít nhất 5 Rule ID có tiêu chí đo được
-- Mọi thay đổi trong Guideline v1 đều có mã đề xuất đã duyệt trong cr_form, không sửa quy tắc bằng miệng
-- Đã hoàn thành đủ 6 lượt gán và kiểm, xuất đủ 7 bản chụp của L2
-- Đã tham gia kiểm mẫu QC 5, hoàn thành Exit ticket cá nhân và nộp link fork Public lên LMS
+- [x] Guideline v0 (`ket-qua/guideline_v0.md`) tối đa 1 trang, đủ 5 lớp và đủ 5 Rule ID (`R-NhomTop1IT-01` đến `R-NhomTop1IT-05`) có tiêu chí đo được.
+- [x] Mọi thay đổi trong Guideline v1 (`ket-qua/guideline_v1.md`) đều gắn mã đề xuất đã duyệt (`ĐX-01` đến `ĐX-04`) trong `ket-qua/cr_form.csv`, không sửa quy tắc bằng miệng.
+- [x] Đã hoàn thành đủ 6 lượt gán và kiểm (V1: L2 T, L1 K1, L5 K2; V2: L2 T, L5 K1, L1 K2) và xuất đủ 7 bản chụp của L2 (`r0_L2`, `r1_L2_T/K1/K2`, `r2_L2_T/K1/K2`).
+- [x] Đã tham gia kiểm mẫu QC 5: 12 hộp trên L3 (`QC-25` đến `QC-36` trong `ket-qua/qc5.csv`) và quét toàn frame `s03f53` (`QF-03` trong `ket-qua/qc5-frames.csv`).
+- [ ] Hoàn thành Exit ticket 3 câu cá nhân (chờ Coach phát trên lớp).
+- [ ] Tự nộp link fork Public của nhóm lên LMS trước hạn.
