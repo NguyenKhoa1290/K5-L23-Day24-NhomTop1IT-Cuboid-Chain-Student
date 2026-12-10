@@ -1,0 +1,111 @@
+{
+  "snapshot_da_chay": [
+    "r1_L1_K1.csv",
+    "r1_L1_T.csv",
+    "r1_L2_K1.csv",
+    "r1_L2_T.csv",
+    "r1_L3_K1.csv",
+    "r1_L3_T.csv",
+    "r1_L4_K1.csv",
+    "r1_L4_T.csv",
+    "r1_L5_K1.csv",
+    "r1_L5_T.csv"
+  ],
+  "audit_so_duoc": 103,
+  "audit_ngoai_mau": {
+    "E2": 1,
+    "E5": 9
+  },
+  "co": 277,
+  "khop": 56,
+  "recall": 0.544,
+  "precision_toi_thieu": 0.202,
+  "theo_ma_loi": {
+    "E1": {
+      "audit": 12,
+      "co": 19,
+      "khop": 1,
+      "recall": 0.083,
+      "precision_toi_thieu": 0.053
+    },
+    "E2": {
+      "audit": 20,
+      "co": 90,
+      "khop": 20,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.222
+    },
+    "E3": {
+      "audit": 12,
+      "co": 13,
+      "khop": 9,
+      "recall": 0.75,
+      "precision_toi_thieu": 0.692
+    },
+    "E4": {
+      "audit": 4,
+      "co": 0,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": null
+    },
+    "E6": {
+      "audit": 49,
+      "co": 155,
+      "khop": 26,
+      "recall": 0.531,
+      "precision_toi_thieu": 0.168
+    },
+    "E7": {
+      "audit": 1,
+      "co": 0,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": null
+    },
+    "E8": {
+      "audit": 5,
+      "co": 0,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": null
+    }
+  },
+  "theo_luat": {
+    "R_CLUTTER": {
+      "co": 74,
+      "khop": 15,
+      "precision_toi_thieu": 0.203
+    },
+    "R_DARK": {
+      "co": 94,
+      "khop": 17,
+      "precision_toi_thieu": 0.181
+    },
+    "R_DAY": {
+      "co": 90,
+      "khop": 20,
+      "precision_toi_thieu": 0.222
+    },
+    "R_EGO": {
+      "co": 7,
+      "khop": 5,
+      "precision_toi_thieu": 0.714
+    },
+    "R_HEADING": {
+      "co": 19,
+      "khop": 1,
+      "precision_toi_thieu": 0.053
+    },
+    "R_PTS": {
+      "co": 1,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_SIZE": {
+      "co": 13,
+      "khop": 9,
+      "precision_toi_thieu": 0.692
+    }
+  }
+}
