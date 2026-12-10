@@ -2,7 +2,7 @@
 
 - Phụ trách: D (Script Lead). Tệp luật: `ket-qua/checks.py` (8 luật `rule_*`).
 - Đo bằng `scripts/script_eval.py --round 1` trên snapshot **T và K1** (không đo trên K2).
-- Dữ liệu: `audit_log_r1.csv` (113 dòng), Data-VF của buổi học. Số đo chính thức trong `ket-qua/script_eval_r1.json`, danh sách cờ trong `ket-qua/flags_eval_r1.csv`.
+- Dữ liệu: `audit_log_r1.csv` (115 dòng), Data-VF của buổi học. Số đo chính thức trong `ket-qua/script_eval_r1.json`, danh sách cờ trong `ket-qua/flags_eval_r1.csv`.
 
 ## 1. Các luật
 
