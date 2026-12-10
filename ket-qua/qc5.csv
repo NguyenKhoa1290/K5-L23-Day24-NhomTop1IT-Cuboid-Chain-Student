@@ -1,0 +1,61 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-01,L1,s01f09,28455,Car,20.3,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E) [frame bay]: n=281 diem; dz=+0.13m; dim=4.03x1.88x1.38m dat Bang 4.3; 0 co checks.py
+QC-02,L1,s01f09,28459,Car,35.1,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E) [frame bay]: n=21 diem; gz=n/a; dim=3.47x1.80x1.51m dat Bang 4.3; 0 co checks.py
+QC-03,L1,s01f09,28462,Car,36.0,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E) [frame bay]: n=77 diem; dz=+0.02m; dim=3.95x1.67x1.78m dat Bang 4.3; 0 co checks.py
+QC-04,L1,s01f54,28482,Cyclist,10.9,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=304 diem; dz=+0.13m; dim=1.89x0.62x1.68m dat Bang 4.3; 0 co checks.py
+QC-05,L1,s01f54,28485,Car,28.9,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=29 diem; gz=n/a; dim=3.47x1.65x1.46m dat Bang 4.3; 0 co checks.py
+QC-06,L1,s01f54,28486,Cyclist,33.2,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=28 diem; gz=n/a; dim=1.99x0.65x1.72m dat Bang 4.3; 0 co checks.py
+QC-07,L1,s01f54,28488,Car,34.2,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=120 diem; gz=n/a; dim=4.15x1.79x2.10m dat Bang 4.3; 0 co checks.py
+QC-08,L1,s02f01,29062,Bus,6.2,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=12753 diem; dz=-0.07m; dim=12.28x2.90x3.35m dat Bang 4.3; 0 co checks.py
+QC-09,L1,s03f04,28524,Car,16.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=74 diem; dz=+0.20m; dim=4.08x1.73x1.49m dat Bang 4.3; 0 co checks.py
+QC-10,L1,s03f04,29055,Truck,23.1,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=203 diem; dz=-0.14m; dim=3.33x1.77x2.08m dat Bang 4.3; 0 co checks.py
+QC-11,L1,s04f01,28531,Car,35.9,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=80 diem; dz=+0.15m; dim=3.62x1.65x1.48m dat Bang 4.3; 0 co checks.py
+QC-12,L1,s05f04,28547,Car,14.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (E): n=307 diem; gz=n/a; dim=4.07x1.65x1.34m dat Bang 4.3; 0 co checks.py
+QC-13,L2,s01f20,28571,Car,33.5,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=96 diem; dz=+0.07m; dim=4.22x1.79x1.48m dat Bang 4.3; 0 co checks.py
+QC-14,L2,s02f52,28609,Car,30.7,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=127 diem; dz=+0.01m; dim=4.14x1.83x1.54m dat Bang 4.3; 0 co checks.py
+QC-15,L2,s02f52,28611,Car,21.1,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=350 diem; dz=+0.01m; dim=4.21x1.79x1.61m dat Bang 4.3; 0 co checks.py
+QC-16,L2,s02f52,28612,Car,20.0,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=296 diem; dz=+0.17m; dim=4.35x1.91x1.44m dat Bang 4.3; 0 co checks.py
+QC-17,L2,s03f16,28631,Car,21.4,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A) [frame bay]: n=171 diem; dz=+0.03m; dim=4.13x1.73x1.46m dat Bang 4.3; 0 co checks.py
+QC-18,L2,s03f16,28634,Truck,2.7,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A) [frame bay]: n=8511 diem; dz=-0.03m; dim=5.55x2.00x2.20m dat Bang 4.3; 0 co checks.py
+QC-19,L2,s03f16,28641,Cyclist,30.6,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A) [frame bay]: n=69 diem; dz=+0.18m; dim=1.98x0.90x1.67m dat Bang 4.3; 0 co checks.py
+QC-20,L2,s04f09,28650,Car,16.4,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=549 diem; dz=+0.01m; dim=4.05x1.90x1.65m dat Bang 4.3; 0 co checks.py
+QC-21,L2,s04f09,28653,Car,37.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=82 diem; dz=+0.02m; dim=4.50x1.95x1.86m dat Bang 4.3; 0 co checks.py
+QC-22,L2,s04f09,28663,Pedestrian,22.0,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=92 diem; dz=+0.18m; dim=0.70x0.70x1.75m dat Bang 4.3; co R_CLUTTER da xac minh la bao nham vat that
+QC-23,L2,s05f12,28693,Pedestrian,30.0,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=38 diem; dz=+0.00m; dim=0.84x0.66x1.79m dat Bang 4.3; 0 co checks.py
+QC-24,L2,s05f12,29067,Truck,26.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (A): n=474 diem; dz=+0.10m; dim=6.00x2.40x2.90m dat Bang 4.3; co R_HEADING da xac minh la bao nham vat that
+QC-25,L3,s01f36,29182,Cyclist,10.2,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B) [frame bay]: n=466 diem; dz=+0.02m; dim=1.97x0.68x1.75m dat Bang 4.3; 0 co checks.py
+QC-26,L3,s01f36,29185,Car,43.7,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B) [frame bay]: n=64 diem; dz=+0.08m; dim=4.77x1.99x1.97m dat Bang 4.3; 0 co checks.py
+QC-27,L3,s01f36,29189,Pedestrian,23.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B) [frame bay]: n=41 diem; dz=+0.02m; dim=0.85x0.69x1.82m dat Bang 4.3; 0 co checks.py
+QC-28,L3,s01f36,29190,Car,28.6,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B) [frame bay]: n=51 diem; dz=+0.17m; dim=4.13x1.75x1.42m dat Bang 4.3; 0 co checks.py
+QC-29,L3,s02f27,29202,Car,45.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=43 diem; gz=n/a; dim=4.36x1.85x1.51m dat Bang 4.3; 0 co checks.py
+QC-30,L3,s03f22,29212,Car,48.6,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=39 diem; dz=+0.16m; dim=4.51x1.84x1.51m dat Bang 4.3; 0 co checks.py
+QC-31,L3,s04f17,29234,Car,11.2,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=1113 diem; dz=+0.02m; dim=4.13x1.70x1.68m dat Bang 4.3; 0 co checks.py
+QC-32,L3,s04f17,29239,Car,17.3,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=594 diem; dz=+0.07m; dim=4.68x1.79x1.53m dat Bang 4.3; 0 co checks.py
+QC-33,L3,s05f18,29256,Car,36.3,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=39 diem; dz=+0.09m; dim=4.51x1.93x1.48m dat Bang 4.3; 0 co checks.py
+QC-34,L3,s05f18,29259,Car,39.4,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=26 diem; dz=+0.05m; dim=4.74x1.68x1.47m dat Bang 4.3; 0 co checks.py
+QC-35,L3,s05f18,29262,Truck,23.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=1346 diem; dz=+0.05m; dim=10.43x2.60x3.53m dat Bang 4.3; 0 co checks.py
+QC-36,L3,s05f18,29263,Truck,43.2,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (B): n=242 diem; dz=-0.11m; dim=8.45x2.92x3.32m dat Bang 4.3; 0 co checks.py
+QC-37,L4,s01f41,28813,Car,26.6,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=193 diem; dz=+0.02m; dim=4.62x1.79x1.47m dat Bang 4.3; 0 co checks.py
+QC-38,L4,s01f41,29040,Cyclist,9.6,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=501 diem; dz=+0.10m; dim=1.86x0.60x1.70m dat Bang 4.3; 0 co checks.py
+QC-39,L4,s02f32,28835,Car,32.5,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=123 diem; dz=+0.11m; dim=4.21x1.79x1.56m dat Bang 4.3; 0 co checks.py
+QC-40,L4,s02f32,28842,Cyclist,38.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=38 diem; dz=+0.03m; dim=1.97x0.92x1.78m dat Bang 4.3; 0 co checks.py
+QC-41,L4,s03f33,28845,Car,4.7,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C) [frame bay]: n=3841 diem; dz=+0.02m; dim=4.14x1.75x1.56m dat Bang 4.3; 0 co checks.py
+QC-42,L4,s03f33,28846,Car,33.4,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C) [frame bay]: n=111 diem; dz=+0.02m; dim=4.31x1.90x1.83m dat Bang 4.3; 0 co checks.py
+QC-43,L4,s03f33,28856,Pedestrian,18.4,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C) [frame bay]: n=74 diem; dz=+0.10m; dim=0.70x0.70x1.85m dat Bang 4.3; co R_CLUTTER da xac minh la bao nham vat that
+QC-44,L4,s04f23,28864,Car,18.6,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=593 diem; dz=+0.00m; dim=4.59x1.78x1.56m dat Bang 4.3; 0 co checks.py
+QC-45,L4,s04f46,28888,Car,7.3,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=1786 diem; dz=+0.03m; dim=4.19x1.74x1.42m dat Bang 4.3; 0 co checks.py
+QC-46,L4,s05f28,28905,Car,31.1,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=55 diem; dz=+0.02m; dim=3.96x1.72x1.51m dat Bang 4.3; 0 co checks.py
+QC-47,L4,s05f28,28906,Truck,9.5,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=1109 diem; dz=+0.06m; dim=3.76x1.70x1.82m dat Bang 4.3; 0 co checks.py
+QC-48,L4,s05f28,28912,Cyclist,33.0,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (C): n=29 diem; dz=+0.13m; dim=1.97x0.88x1.65m dat Bang 4.3; 0 co checks.py
+QC-49,L5,s01f46,28923,Car,22.3,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D): n=98 diem; dz=-0.02m; dim=4.25x1.76x1.55m dat Bang 4.3; 0 co checks.py
+QC-50,L5,s01f46,28925,Car,39.5,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D): n=87 diem; dz=-0.10m; dim=4.64x1.95x1.75m dat Bang 4.3; 0 co checks.py
+QC-51,L5,s01f46,29075,Cyclist,21.0,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D): n=94 diem; dz=-0.00m; dim=1.70x0.90x1.80m dat Bang 4.3; 0 co checks.py
+QC-52,L5,s01f46,29076,Cyclist,24.5,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D): n=24 diem; dz=-0.10m; dim=1.83x0.95x1.57m dat Bang 4.3; 0 co checks.py
+QC-53,L5,s02f39,28947,Car,31.5,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D): n=144 diem; dz=+0.10m; dim=4.05x1.83x1.63m dat Bang 4.3; 0 co checks.py
+QC-54,L5,s04f36,28984,Car,46.9,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D): n=50 diem; gz=n/a; dim=3.72x1.78x1.58m dat Bang 4.3; 0 co checks.py
+QC-55,L5,s04f36,28985,Car,45.8,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D): n=58 diem; dz=-0.03m; dim=4.73x1.93x1.70m dat Bang 4.3; 0 co checks.py
+QC-56,L5,s05f43,29020,Car,5.3,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D) [frame bay]: n=2805 diem; dz=+0.01m; dim=4.16x1.76x1.74m dat Bang 4.3; 0 co checks.py
+QC-57,L5,s05f43,29021,Car,24.7,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D) [frame bay]: n=276 diem; dz=+0.06m; dim=3.67x1.73x1.75m dat Bang 4.3; co R_HEADING da xac minh la bao nham vat that
+QC-58,L5,s05f43,29032,Truck,35.3,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D) [frame bay]: n=238 diem; dz=-0.00m; dim=4.88x2.02x2.68m dat Bang 4.3; 0 co checks.py
+QC-59,L5,s05f43,29073,Truck,40.0,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D) [frame bay]: n=432 diem; dz=-0.11m; dim=7.42x2.89x4.01m dat Bang 4.3; 0 co checks.py
+QC-60,L5,s05f43,29074,Car,41.9,dung,,,R-NhomTop1IT-04,khong,Kiem cheo (D) [frame bay]: n=74 diem; dz=-0.12m; dim=4.52x1.96x1.57m dat Bang 4.3; 0 co checks.py
