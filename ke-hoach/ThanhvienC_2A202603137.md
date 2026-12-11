@@ -3,12 +3,12 @@
 ## 1) Thông tin cá nhân và vai trò
 
 - Mã vai trong nhóm: C
-- Họ và tên: (điền họ và tên)
-- Mã học viên: (điền mã học viên)
+- Họ và tên: Lê Đức Lượng
+- Mã học viên: 2A202603137
 - Vai phụ trách cố định: Audit Lead (gom nhật ký kiểm 2 vòng, chạy báo cáo thống kê lỗi, lập báo cáo điểm yếu v0 và v1, tính 7 điểm cải thiện của cả nhóm)
 - Phần việc tác giả phụ trách: L3 (6 frame giữa trong gói 30 frame của nhóm)
 - Máy chạy CVAT local cho L3: Máy C (địa chỉ http://localhost:8080)
-- Tài khoản CVAT local: (điền tên đăng nhập, không ghi mật khẩu vào tệp này)
+- Tài khoản CVAT local: (không lưu thông tin đăng nhập lên kho Public)
 
 ## 2) Lịch dây chuyền gán và kiểm chéo của C
 
@@ -96,15 +96,22 @@ Lưu ý khi làm K2 ở Vòng 1 (phần L1) và Vòng 2 (phần L2):
 
 ## 5) Phiếu theo dõi cải thiện cá nhân của C
 
-- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): (điền sau T5)
-- Hành động cải thiện cụ thể ở vòng 2: (điền sau T5)
-- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): (điền sau T5)
-- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: (điền sau T6)
-- Một việc đã làm tốt và một thay đổi thử ở vòng 2: (điền cuối buổi)
+Số liệu đối chiếu trực tiếp từ `ket-qua/member_report_v0.md` (sau vòng 1) và `ket-qua/member_report_v1.md` (sau vòng 2).
+
+- Điểm yếu vòng 1 (ghi rõ số liệu và đơn vị đo): Ở vai tác giả phần L3 (`98` hộp ở `r1_L3_T.csv`), nhóm lỗi `E3 + E6` gồm `6/98` hộp = **6,12 lỗi/100 hộp** (`3 E3` hộp rộng quá chuẩn `#29063, #29061, #29051` do tác giả vẽ và `3 E6` hộp ma `Cyclist` từ `PL`); ở vai K1 phần L2 (`71` hộp) bỏ lọt `2` lỗi `E5` nặng (`0,28` lỗi/10 hộp).
+- Hành động cải thiện cụ thể ở vòng 2: Chạy bắt buộc cổng QC `checks.py` (8 luật) trước khi lưu, kiểm view Top chiều rộng mọi hộp `Truck`/`Bus`/`Car` theo Bảng 4.3 (`ĐX-02`), xóa `Cyclist` dựng trống/hộp ma trên bồn cây (`ĐX-01`), và kiểm mặt cắt bên đỉnh mái khi làm kiểm chéo (`ĐX-02`, `ĐX-04`).
+- Mục tiêu vòng 2 (khác số vòng 1, cùng đơn vị đo): Giảm tổng lỗi `E3 + E6` trên L3 từ `6,12` xuống **≤ 2,00 lỗi/100 hộp** (giảm ≥ 67%), đo theo cùng công thức (tổng `E3 + E6` do K1+K2 tìm được ÷ số hộp L3 × 100).
+- Kết quả đo được ở vòng 2 và tỷ lệ đạt mục tiêu: Theo đúng định nghĩa gộp `T + PL` đã chốt ở `v0`, L3 vòng 2 ghi nhận `7/85` hộp = **8,24 lỗi/100 hộp** (`1 E3` cắt nóc từ `T` ở `#28791` và `6 E6` hộp ma từ `PL` được K2 là D phát hiện khi đối chiếu 7 camera + `R_DARK`), nên tỷ lệ đạt mục tiêu tính chặt bằng **0,0% (`0,000`)**. Xét riêng lỗi do chính tác giả (`nguon_loi = T`), tỷ lệ `E3` giảm **61,4%** (từ `3,06` xuống `1,18` lỗi/100 hộp) và C đã chủ động xóa `11` hộp ma ở `r2_L3_T.csv`. Ở vai kiểm chéo vòng 2: C bắt `3` lỗi `E3` cắt nóc trên L1 (`#28483, #28529, #28549`, xóa cờ `R_PTS` và `R_CLUTTER`), bắt `3` lỗi `E3` cắt nóc trên L2 (`#28613, #28647, #28690`), và giữ `0` lỗi K1 gây thêm.
+- Một việc đã làm tốt và một thay đổi thử ở vòng 2:
+  - Làm tốt: Gom, chuẩn hóa và kiểm chứng đầy đủ hai vòng nhật ký `audit_log_r1.csv` (`115` dòng, `100%` đủ bằng chứng) và `audit_log_r2.csv` (`28` dòng, `100%` đủ 14 cột); xuất `audit_report_r1/r2.json`, hoàn thiện `member_report_v0.md`, `member_report_v1.md` (tính trung thực điểm cải thiện nhóm `77,0% = 5,39/7,00`, không xếp hạng thành viên) và bảng số liệu Slide 3 trong `present.pdf`; hoàn thành đủ 6 lượt gán/kiểm CVAT và xử lý dứt điểm lỗi cắt nóc `E3` ở L1, L2.
+  - Thay đổi áp dụng ở vòng 2 và tiếp tục duy trì: Dùng `checks.py` làm cổng QC trước khi chuyền máy đã xóa `11` hộp ma trên L3 và `0` lỗi nặng ở vòng 2; bài học duy trì cho các vòng sau là luôn kết hợp chiếu đủ 7 camera (để bắt nốt hộp ma `R_DARK` trên bồn cây) và kiểm đồng thời đỉnh mái ở mặt cắt bên mỗi khi hạ đáy hộp theo `ĐX-02`.
 
 ## 6) Bảng tự kiểm cuối buổi của C
 
-- Cả hai tệp nhật ký vòng 1 và vòng 2 đều đủ cột, khớp mã vai với lịch chuyền và đạt từ 90% dòng trở lên có đủ bằng chứng
-- Báo cáo điểm yếu v0 và v1 không xếp hạng người, mọi kết luận đều có số liệu cụ thể và giữ cùng đơn vị so sánh
-- Đã hoàn thành đủ 6 lượt gán và kiểm, xuất đủ 7 bản chụp của L3
-- Đã tham gia kiểm mẫu QC 5, hoàn thành Exit ticket cá nhân và nộp link fork Public lên LMS
+- [x] Cả hai tệp nhật ký `ket-qua/audit_log_r1.csv` (`115` dòng) và `ket-qua/audit_log_r2.csv` (`28` dòng) đều đủ cột (`13` và `14` cột), khớp mã vai với `schedule.csv`/`schedule_r2.csv` và đạt `100%` (≥ `90%`) dòng có đủ mã lỗi, mức, nguồn lỗi và bằng chứng.
+- [x] Báo cáo điểm yếu `ket-qua/member_report_v0.md` và `ket-qua/member_report_v1.md` đủ 5 thành viên A–E, không xếp hạng người, mọi kết luận đều có số liệu cụ thể và giữ nguyên định nghĩa/đơn vị so sánh.
+- [x] Đã hoàn thành đủ 6 lượt gán và kiểm (V1: L3 T, L2 K1, L1 K2; V2: L3 T, L1 K1, L2 K2), xuất đủ 7 bản chụp của L3 (`r0_L3`, `r1_L3_T/K1/K2`, `r2_L3_T/K1/K2`) và vượt qua cả 3 mốc `python -m labkit` (`round-1`, `qc`, `submit`).
+- [x] Đã tham gia kiểm mẫu QC 5: 12 hộp trên L4 (`QC-37` đến `QC-48` trong `ket-qua/qc5.csv`) và quét toàn frame `s03f33` (`QF-04` trong `ket-qua/qc5-frames.csv`).
+- [x] Đã đóng góp đầy đủ số liệu và nội dung Slide 3 trong `ket-qua/present.pdf` (chỉ dùng bảng và biểu đồ, không chèn ảnh camera/CVAT/BEV).
+- [ ] Hoàn thành Exit ticket 3 câu cá nhân (chờ Coach phát trên lớp).
+- [ ] Tự nộp link fork Public của nhóm lên LMS trước hạn.
